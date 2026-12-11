@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зерно — кофейня</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5EEE3; --ink:#2B1A12; --accent:#A1461F; --sand:#E6D5BF;
+  --line:#D9C7AE; --muted:#5E4332;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--accent)}
+a:hover{color:var(--ink)}
+h1,h2,h3,.logo{font-family:Fraunces,serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+
+/* Шапка */
+header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+.logo{font-weight:700;font-size:28px}
+nav{display:flex;flex-wrap:wrap;gap:28px;font-weight:500}
+nav a{text-decoration:none}
+
+/* Главный экран */
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:48px;padding-bottom:96px}
+.hero-text{flex:1 1 440px}
+.kicker{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:var(--accent)}
+.hero h1{margin:16px 0 24px;font-weight:700;font-size:clamp(40px,6vw,68px);line-height:1.05}
+.hero p{margin:0 0 32px;max-width:480px}
+.buttons{display:flex;flex-wrap:wrap;gap:16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:12px 28px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{opacity:.85;color:inherit}
+.btn.primary:hover{color:#fff}
+.hero-img{flex:1 1 360px;aspect-ratio:4/5;background:var(--sand);border-radius:200px 200px 24px 24px;display:flex;align-items:flex-end;justify-content:center;padding:24px;color:#6B4A36;font-size:15px;overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover;margin:-24px;max-width:none}
+
+/* О нас */
+.about{background:var(--ink);color:var(--bg)}
+.about .wrap{display:flex;flex-wrap:wrap;gap:48px;padding-top:88px;padding-bottom:88px}
+.about h2{flex:1 1 320px;margin:0;font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.15}
+.about div{flex:1 1 400px;display:flex;flex-direction:column;gap:20px}
+.about p{margin:0}
+
+/* Меню */
+.menu{padding-top:96px;padding-bottom:64px}
+.menu h2{margin:0 0 8px;font-weight:700;font-size:clamp(32px,4vw,44px)}
+.menu .note{margin:0 0 48px}
+.cols{display:flex;flex-wrap:wrap;gap:48px}
+.col{flex:1 1 420px}
+.col h3{margin:0 0 20px;font-size:26px;color:var(--accent)}
+.item{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.item small{display:block;font-size:15px;color:var(--muted)}
+
+/* Контакты */
+.visit{padding-top:32px;padding-bottom:96px}
+.card{background:var(--sand);border-radius:24px;padding:56px;display:flex;flex-wrap:wrap;gap:48px}
+.card>div{flex:1 1 300px}
+.card h2{margin:0 0 16px;font-weight:700;font-size:clamp(30px,4vw,40px)}
+.card h3{margin:0 0 12px;font-size:18px;font-family:Inter,sans-serif}
+.card p{margin:0 0 8px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:6px 0}
+
+/* Подвал */
+footer{border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding-top:32px;padding-bottom:32px}
+footer .logo{font-size:20px;color:var(--ink)}
+
+@media (max-width:600px){
+  .wrap{padding:0 20px}
+  .card{padding:32px 24px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Зерно</div>
+    <nav>
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#visit">Как нас найти</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div class="hero-text">
+      <div class="kicker">Кофейня и обжарка</div>
+      <h1>Кофе, который хочется не торопить</h1>
+      <p>Обжариваем зерно сами, готовим по одной чашке и никуда не спешим. Заходите за эспрессо с собой или на длинный разговор у окна.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#menu">Смотреть меню</a>
+        <a class="btn" href="#visit">Как добраться</a>
+      </div>
+    </div>
+    <!-- Чтобы вставить фото: замените текст ниже на <img src="photo.jpg" alt="Наша кофейня"> -->
+    <div class="hero-img">Фото кофейни или чашки</div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <h2>Маленькое место с большим вниманием к деталям</h2>
+      <div>
+        <p>Мы выбираем зерно у небольших ферм и обжариваем его партиями, чтобы вкус всегда был свежим. Бариста знают каждого гостя в лицо и помнят, кто пьёт флэт уайт, а кто фильтр.</p>
+        <p>Каждое утро выпекаем круассаны и булочки. К кофе всегда найдётся что-то тёплое и домашнее.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap menu" id="menu">
+    <h2>Меню</h2>
+    <p class="note">Цены укажите свои: сейчас на их месте заглушки.</p>
+    <div class="cols">
+      <div class="col">
+        <h3>Кофе</h3>
+        <div class="item"><div><b>Эспрессо</b><small>Насыщенный, с плотной кремой</small></div><div>[ЦЕНА]</div></div>
+        <div class="item"><div><b>Капучино</b><small>Бархатная молочная пена</small></div><div>[ЦЕНА]</div></div>
+        <div class="item"><div><b>Флэт уайт</b><small>Двойной эспрессо и молоко</small></div><div>[ЦЕНА]</div></div>
+        <div class="item"><div><b>Фильтр-кофе</b><small>Сорт недели, мягкая кислинка</small></div><div>[ЦЕНА]</div></div>
+      </div>
+      <div class="col">
+        <h3>Не только кофе</h3>
+        <div class="item"><div><b>Какао на молоке</b><small>Горький шоколад и корица</small></div><div>[ЦЕНА]</div></div>
+        <div class="item"><div><b>Чай в чайнике</b><small>Чёрный, зелёный или травяной</small></div><div>[ЦЕНА]</div></div>
+        <div class="item"><div><b>Круассан</b><small>Свежий, с маслом</small></div><div>[ЦЕНА]</div></div>
+        <div class="item"><div><b>Десерт дня</b><small>Спросите у бариста</small></div><div>[ЦЕНА]</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap visit" id="visit">
+    <div class="card">
+      <div>
+        <h2>Заходите в гости</h2>
+        <p>[АДРЕС КОФЕЙНИ]</p>
+        <p>[ТЕЛЕФОН]</p>
+      </div>
+      <div>
+        <h3>Часы работы</h3>
+        <div class="row"><span>Понедельник — пятница</span><b>[ЧАСЫ]</b></div>
+        <div class="row"><span>Суббота — воскресенье</span><b>[ЧАСЫ]</b></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo">Зерно</span>
+    <span>© 2026 Зерно. Все права защищены.</span>
+  </div>
+</footer>
+
+</body>
+</html>
